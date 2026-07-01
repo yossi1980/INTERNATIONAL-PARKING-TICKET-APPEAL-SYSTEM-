@@ -32,7 +32,7 @@ This project was created and is maintained by:
 - Project: **International Parking Ticket Appeal System** (sela.ai - Parking Ticket Intel)
 
 Any forks, modifications, or derivative works **MUST** preserve:
-- The Author's full name: **Joseph Sila**
+- The Author's full name: **Joseph Sela**
 - The project name: **International Parking Ticket Appeal System**
 - The `LICENSE` and `NOTICE` files in full
 - Clear attribution in any user-facing application or documentation
