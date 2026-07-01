@@ -1,0 +1,81 @@
+Custom License for International Parking Ticket Appeal System
+Version 1.0 – 2026-07-01
+
+Copyright (c) 2026
+Joseph Sila
+GitHub: https://github.com/yossi1980
+
+1. DEFINITIONS
+   "Software" means the International Parking Ticket Appeal System and all associated
+   code, files, documentation, and related assets contained in this repository.
+   "Author" means Joseph Sila.
+   "You" (or "Your") means any individual or legal entity exercising permissions
+   granted by this License.
+
+2. PERMITTED USE – NON-COMMERCIAL
+   2.1. You may use, copy, modify, and distribute the Software, in whole or in part,
+        for personal, educational, or internal non-commercial purposes.
+   2.2. Any such use MUST retain:
+        (a) this License file in full;
+        (b) a clear attribution to the Author in any derived work, including:
+            "Based on International Parking Ticket Appeal System by Joseph Sila";
+        (c) all copyright and attribution notices present in the original Software.
+
+3. COMMERCIAL USE – PRIOR WRITTEN APPROVAL ONLY
+   3.1. Commercial use of the Software (including but not limited to offering the
+        Software as a paid service, integrating it into a paid product, or using it
+        as part of a revenue-generating system) is NOT permitted without prior written
+        approval from the Author.
+   3.2. To obtain commercial rights, You must contact the Author and receive explicit
+        written permission (e.g., contract, email agreement).
+   3.3. Any approved commercial use MUST:
+        (a) preserve the Author's name and attribution in the user-facing application
+            (e.g., "Powered by International Parking Ticket Appeal System by Joseph Sila");
+        (b) comply with any additional terms specified by the Author in writing.
+
+4. ATTRIBUTION AND CREDIT – MANDATORY
+   4.1. You MUST NOT remove, obscure, or alter:
+        (a) the Author's name: Joseph Sila;
+        (b) the project name: International Parking Ticket Appeal System;
+        (c) any attribution notice in the Software, the README, or associated materials.
+   4.2. Any forks, modifications, or derivative works MUST clearly state:
+        "Original project: International Parking Ticket Appeal System by Joseph Sila"
+        in their README or equivalent documentation.
+   4.3. Violation of this section automatically and immediately terminates all rights
+        granted under this License.
+
+5. MODIFICATIONS AND DERIVATIVE WORKS
+   5.1. You may modify the Software and create derivative works for non-commercial
+        purposes under the conditions of Sections 2 and 4.
+   5.2. You MUST clearly indicate in Your documentation what has been changed and by whom.
+   5.3. You MUST NOT represent modified versions as the original work of the Author.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE
+   FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. LIMITATION OF LIABILITY
+   To the maximum extent permitted by applicable law, the Author shall not be liable
+   for any direct, indirect, incidental, special, exemplary, or consequential damages
+   arising out of the use or inability to use the Software.
+
+8. TERMINATION
+   8.1. Any breach of this License (including unauthorized commercial use or removal
+        of attribution) automatically terminates Your rights under this License.
+   8.2. Upon termination, You must immediately stop using the Software and destroy
+        any copies in Your possession.
+
+9. GOVERNING LAW
+   This License shall be governed by and construed in accordance with the laws of
+   the State of Israel, without regard to its conflict-of-law principles.
+
+---
+
+For commercial licensing or special agreements, please contact:
+   Author: Joseph Sila
+   GitHub: https://github.com/yossi1980
+   Project: International Parking Ticket Appeal System (sela.ai - Parking Ticket Intel)
